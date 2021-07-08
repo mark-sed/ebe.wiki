@@ -1,1 +1,0 @@
-* Ebe internal language
