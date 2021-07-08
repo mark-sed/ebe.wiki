@@ -1,1 +1,1 @@
-Welcome to the ebe wiki!
+* Ebe internal language
