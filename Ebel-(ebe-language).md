@@ -11,5 +11,7 @@ Simply said ebel is a set of instruction in a pipeline which modify input text. 
 | `DEL`         | Delete       | Delete object                                |               | All      |
 | `SWAP #ofst`  | Swap         | Swaps current object with an object of specified offset | Positive offset | Words, Lines |
 | `CONCAT #ofst`| Concatenate  | Concatenates current line with a line at specified offset | Positive offset | Lines    |
-| ``            |              |                                              |               |
-| ``            |              |                                              |               |
+| `PASS name`   | Set parsing  | Sets which pass to switch to                 |`word`/`line`/`page`| All (control) |
+| `LOOP`        | Loop pass    | Loop current pass until end of pass is reached |             | All      |
+| ``            |              |                                              |               |          |
+| ``            |              |                                              |               |          |
