@@ -4,10 +4,17 @@ _x/09/2021_
   * Multi-level logging (5 level currently).
   * Logging can be enabled for certain functions using csv `file::function` format after `-v` option. `-v` can be nested or level number can be used (eg. `-vvv` or `-v3`). -DDISABLE_LOGGING during compilation can be used to completely remove logging, which might be useful for faster processing.
   * Logging info has been added to functions for debugging.
+* Scanner is now modular so that multiple scanners (for different file types) can be added.
 
 # 0.2.0
 _21/08/2021_
+* Base engine implemented to support modular engines.
+* Base genetic engine implemented (with some needed functionality like mutations and crossovers).
+* Basic text engine (Jenn) with only text pass.
+
+# 0.1.0
+_25/07/2021_
 * Text parsing.
 * Ebel parsing.
-* Basic text engine (Jenn) with only text pass.
 * Interpreter with only stdout output.
+* Argument handling
