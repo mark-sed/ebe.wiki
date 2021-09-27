@@ -5,6 +5,9 @@ _x/09/2021_
   * Logging can be enabled for certain functions using csv `file::function` format after `-v` option. `-v` can be nested or level number can be used (eg. `-vvv` or `-v3`). -DDISABLE_LOGGING during compilation can be used to completely remove logging, which might be useful for faster processing.
   * Logging info has been added to functions for debugging.
 * Scanner is now modular so that multiple scanners (for different file types) can be added.
+* MiRANDa engine.
+  * Uses completely random program generation.
+  * Designed for statistical purposes not for real program compilation.
 
 # 0.2.0
 _21/08/2021_
