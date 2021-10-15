@@ -1,5 +1,8 @@
-# 0.2.1 [WIP]
-_x/09/2021_
+# 0.2.2 [WIP]
+_xx/xx/2021_
+
+# 0.2.1
+_15/10/2021_
 * Advanced logging system.
   * Multi-level logging (5 level currently).
   * Logging can be enabled for certain functions using csv `file::function` format after `-v` option. `-v` can be nested or level number can be used (eg. `-vvv` or `-v3`). -DDISABLE_LOGGING during compilation can be used to completely remove logging, which might be useful for faster processing.
@@ -8,6 +11,10 @@ _x/09/2021_
 * MiRANDa engine.
   * Uses completely random program generation.
   * Designed for statistical purposes not for real program compilation.
+* New command line arguments added
+  * `--iterations`, `-it` - Sets the number of iterations to be done (overriding engine's own settings).
+  * `--evolutions`, `-e` - Sets the number of evolutions to be done (overriding engine's own settings).
+  * `--engine`, `-E` - Sets what engine will be used (case insensitive).
 
 # 0.2.0
 _21/08/2021_
