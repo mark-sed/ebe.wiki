@@ -1,5 +1,5 @@
 Engines are one of the main components of Ebe. They are what drives the compilation, finding best fitting program for set inputs.  
-To force Ebe to use specific engine, use the `--engine` (or `-E`) option with engine's name (can be found in the engine table bellow in _CMD name_ row).
+To force Ebe to use specific engine, use the `--engine` (or `-E`) option with engine's name (it can be found in the engine table bellow in _command line name_ row).
 
 # Jenn
 
