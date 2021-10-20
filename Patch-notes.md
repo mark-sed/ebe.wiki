@@ -1,6 +1,7 @@
 # 0.2.2 [WIP]
 _xx/xx/2021_
 * Added support for Doxygen (can be generated using `make docs`).
+* Option `-o` now works.
 
 # 0.2.1
 _15/10/2021_
