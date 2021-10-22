@@ -2,6 +2,8 @@
 _xx/xx/2021_
 * Added support for Doxygen (can be generated using `make docs`).
 * Option `-o` now works.
+* CMake support added for compilation of Ebe.
+* Unit tests added to check for compiler correctness.
 
 # 0.2.1
 _15/10/2021_
