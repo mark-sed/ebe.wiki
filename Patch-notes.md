@@ -4,7 +4,7 @@ _xx/xx/2021_
 * Option `-o` now works.
 * CMake support added for compilation of Ebe.
 * Unit tests added to check for compiler correctness.
-* UNICODE and utf-8 support.
+* UNICODE text support.
 
 # 0.2.1
 _15/10/2021_
