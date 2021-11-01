@@ -5,6 +5,8 @@ _xx/xx/2021_
 * CMake support added for compilation of Ebe.
 * Unit tests added to check for compiler correctness.
 * UNICODE text support.
+* Support for interpreting multiple files at once (output is still only stdout).
+  * To invoke this just put multiple files as last arguments in `-i` mode (`ebe -i code.ebel f1 f2 f3 fn`).
 
 # 0.2.1
 _15/10/2021_
