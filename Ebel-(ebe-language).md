@@ -15,5 +15,3 @@ Ebel is case insensitive (`NOP` can be written as `nop` or `NoP` or any combinat
 | `CONCAT #ofst`| Concatenate  | Concatenates current line with a line at specified offset | Positive offset | Lines    |
 | `PASS name`   | Set parsing  | Sets which pass to switch to                 |`words`/`lines`/`documents`| All (control) |
 | `LOOP`        | Loop pass    | Loop above instructions until end of input is reached. Instructions after the loop will be executed and after reaching the end of the pass the loop will execute. LOOP nesting is not supported, last LOOP will be used. |             | All      |
-| ``            |              |                                              |               |          |
-| ``            |              |                                              |               |          |
