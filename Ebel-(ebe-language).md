@@ -2,6 +2,8 @@ Ebe internal language (ebel) is the language to which ebe compiles and which it 
 
 Simply said ebel is a set of instruction in a pipeline which modify input text. These pipelines are created for different passes through the input.
 
+Ebel is case insensitive (`NOP` can be written as `nop` or `NoP` or any combination).
+
 # Ebel instruction set
 `Arguments` in this case means additional instruction argument such as offset, not the actual object (word/line/document) which will be passed to the instruction
 
