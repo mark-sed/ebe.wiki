@@ -14,49 +14,22 @@ Marek, $x // 22 - 1$
 Tomas, $x // 22 - 1$
 ```
 
-Option 1 of ebel generated:
+Generated ebel:
 ```
 PASS words
   NOP
   NOP
   NOP
   # There could possibly be some conversion instruction (to int)
-  x IDIV 22 SUB 1  
-```
-
-Option 2 of ebel generated:
-```
-PASS words
-  NOP
-  NOP
-  NOP
-  # There could possibly be some conversion instruction (to int)
-  x // 22 - 1  
-```
-
-Option 3 of ebel generated:
-```
-PASS words
-  NOP
-  NOP
-  NOP
-  # There could possibly be some conversion instruction (to int)
-  EXPRESSION
+  PASS NUMBER expression  # Number implicitly specifies that the word should be parsed as a whole number
     IDIV $, 22
     SUB $, 1
-  END
-```
-
-Option 4 of ebel generated:
-```
-PASS words
-  NOP
-  NOP
-  NOP
-  # There could possibly be some conversion instruction (to int)
-  PASS expression
-    IDIV $, 22
-    SUB $, 1
-    RETURN
+    RETURN NOP  # After transforming NOP is done on this expression's result
   # Here continues previous words pass
 ```
+
+? - How to handle when PASS type does not match? Maybe ignore it and look after it for one that has matching type?
+? - Perhaps implicit conversion to that type could be done. NUMBER -> FLOAT, NUMBER -> TEXT, FLOAT -> TEXT, FLOAT -> NUMBER.
+? - If coversions are allowed, how to handle multiple patterns (NUMBER and under it FLOAT)?
+! - The GP has to be able to work with this, ebel is not for users to write but for compiler to do it. But probably compiler could do multiple patterns if it finds them or if the user in example uses different expression for different type - then the question is how to handle which one to prioritize (possibly the one that was first).
+! - Ignoring not matchinh types seems to go the most with Ebe's idealogy of always generating an output when compiling and interpreting compiled code (not user written).
