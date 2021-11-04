@@ -28,8 +28,12 @@ PASS words
   # Here continues previous words pass
 ```
 
-? - How to handle when PASS type does not match? Maybe ignore it and look after it for one that has matching type?
-? - Perhaps implicit conversion to that type could be done. NUMBER -> FLOAT, NUMBER -> TEXT, FLOAT -> TEXT, FLOAT -> NUMBER.
-? - If coversions are allowed, how to handle multiple patterns (NUMBER and under it FLOAT)?
-! - The GP has to be able to work with this, ebel is not for users to write but for compiler to do it. But probably compiler could do multiple patterns if it finds them or if the user in example uses different expression for different type - then the question is how to handle which one to prioritize (possibly the one that was first).
-! - Ignoring not matchinh types seems to go the most with Ebe's idealogy of always generating an output when compiling and interpreting compiled code (not user written).
+- ? - How to handle when PASS type does not match? Maybe ignore it and look after it for one that has matching type?
+
+- ? - Perhaps implicit conversion to that type could be done. NUMBER -> FLOAT, NUMBER -> TEXT, FLOAT -> TEXT, FLOAT -> NUMBER.
+
+- ? - If coversions are allowed, how to handle multiple patterns (NUMBER and under it FLOAT)?
+
+- ! - The GP has to be able to work with this, ebel is not for users to write but for compiler to do it. But probably compiler could do multiple patterns if it finds them or if the user in example uses different expression for different type - then the question is how to handle which one to prioritize (possibly the one that was first).
+
+- ! - Ignoring not matchinh types seems to go the most with Ebe's idealogy of always generating an output when compiling and interpreting compiled code (not user written).
