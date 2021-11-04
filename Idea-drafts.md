@@ -57,5 +57,6 @@ PASS words
   PASS expression
     IDIV $, 22
     SUB $, 1
-  END
+    RETURN
+  # Here continues previous words pass
 ```
