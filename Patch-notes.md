@@ -1,5 +1,9 @@
-# 0.2.2 [WIP]
+# 0.2.3 [WIP]
 _xx/xx/2021_
+* Added flex and bison support to more easily define custom lexers and parsers.
+
+# 0.2.2
+_25/10/2021_
 * Added support for Doxygen (can be generated using `make docs`).
 * Option `-o` now works.
 * CMake support added for compilation of Ebe.
