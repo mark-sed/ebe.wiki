@@ -10,8 +10,8 @@ Tomas, 52000
 
 Example outout file `pay-usd.csv` (has to compile with some `-expr` option):
 ```
-Marek, {! $ // 22 - 1 }!
-Tomas, {! $ // 22 - 1 }!
+Marek, {! $ // 22 - 1 !}
+Tomas, {! $ // 22 - 1 !}
 ```
 
 Generated ebel:
