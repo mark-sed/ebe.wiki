@@ -2,6 +2,8 @@
 
 ## User defined expressions
 
+User might define an expression, so that the engine does not have to try to find it, as well, as in cases, where this expression might be ambiguous.
+
 Example of input file `pay-czk.csv`:
 ```
 Marek, 42000
@@ -10,8 +12,8 @@ Tomas, 52000
 
 Example outout file `pay-usd.csv` (has to compile with some `-expr` option):
 ```
-Marek, {! $ // 22 - 1 !}
-Tomas, {! $ // 22 - 1 !}
+Marek, {! $ / 22 - 1 !}
+Tomas, {! $ / 22 - 1 !}
 ```
 
 Generated ebel:
@@ -22,8 +24,8 @@ PASS words
   NOP
   # There could possibly be some conversion instruction (to int)
   PASS NUMBER expression  # Number implicitly specifies that the word should be parsed as a whole number
-    IDIV $, 22
-    SUB $, 1
+    IDIV $1, $, 22
+    SUB $, $1, 1
     RETURN NOP  # After transforming NOP is done on this expression's result
   # Here continues previous words pass
 ```
