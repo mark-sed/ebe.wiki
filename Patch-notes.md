@@ -1,10 +1,19 @@
-# 0.2.3 [WIP]
-_xx/xx/2021_
-* Added flex and bison support to more easily define custom lexers and parsers.
+# 0.2.4 [WIP]
+_xx/xx/202x_
+
+# 0.2.3
+_01/12/2021_
+* Flex and bison support to more easily define custom lexers and parsers.
+* Expression support
+  * New expression sequence that can appear in text files.
+  * Ebel expression pass and arithmetic instructions for NUMBER type.
+* License added (MIT license).
+* Better error messages.
+* Optimizations for compile generated code.
 
 # 0.2.2
 _25/10/2021_
-* Added support for Doxygen (can be generated using `make docs`).
+* Support for Doxygen (can be generated using `make docs`).
 * Option `-o` now works.
 * CMake support added for compilation of Ebe.
 * Unit tests added to check for compiler correctness.
