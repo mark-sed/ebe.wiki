@@ -4,6 +4,11 @@ _xx/xx/202x_
   * Can be set for compilation with `-p` or `--precision` option, which can be followed by whole number from 1 to 100 representing the minimum desired program precision as percentage. 
   * If the value is not provided, then 100 is used.
   * Using this option ignores `-e` (number of evolutions) option.
+* Compilation timeout
+  * Can be set for compilation with `-t` or `--timeout` option followed by timeout time in seconds.
+  * The counting starts from the start of Ebe, but gets checked only in compilation process, meaning that it might take longer to stop the compilation.
+  * Works also with precision, but timeout has higher priority.
+* Compilation displays now overall compile time.
 
 # 0.2.3
 _01/12/2021_
