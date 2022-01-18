@@ -1,5 +1,9 @@
 # 0.2.4 [WIP]
 _xx/xx/202x_
+* Minimum precision compilation option
+  * Can be set for compilation with `-p` or `--precision` option, which can be followed by whole number from 1 to 100 representing the minimum desired program precision as percentage. 
+  * If the value is not provided, then 100 is used.
+  * Using this option ignores `-e` (number of evolutions) option.
 
 # 0.2.3
 _01/12/2021_
