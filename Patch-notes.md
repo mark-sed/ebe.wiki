@@ -10,11 +10,11 @@ _xx/xx/202x_
   * Works also with precision, but timeout has higher priority.
 * Compilation displays now overall compile time.
 * New fitness functions
-  * Can be chose using `-f` or `--fitness` option followed by name of the function (`one2one`/`121`, `levenshtein`/`lev`, `jaro`, `jaro-winkler`/`jw`).
-  * `one2one` - does exact match. Fast, but not very good.
-  * `levenshtein` - Levenshtein distance algorithm.
+  * Can be chose using `-f` or `--fitness` option followed by name of the function.
+  * `one2one`/`121` - does exact match. Fast, but not very good.
+  * `levenshtein`/`lev` - Levenshtein distance algorithm.
   * `jaro` - Jaro distance algorithm.
-  * `jaro-winkler` - Jaro-Winkler distance algorithm. Does `jaro` and for higher precision values does additional computation for more precise fitness.
+  * `jaro-winkler`/`jw` - Jaro-Winkler distance algorithm. Does `jaro` and for higher precision values does additional computation for more precise fitness.
 
 # 0.2.3
 _01/12/2021_
