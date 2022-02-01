@@ -45,15 +45,15 @@ Pass Words
 The if statement approach makes the Ebel syntax way more complex unlike Pass approach, which reuses what already exists.
 
 IF approach:
-+ Instruction and can be in any PASS
-+ Probably more easy to read for people
-- Complex syntax, harder parsing
-- Problems on how to solve multiple expression instructions
+-+ Instruction and can be in any PASS
+-+ Probably more easy to read for people
+-- Complex syntax, harder parsing
+-- Problems on how to solve multiple expression instructions
 
 PASS approach:
-+ Known syntax
-+ Easy to implement
-- To be as powerful as IF is, it requires to allow all subpasses
+-+ Known syntax
+-+ Easy to implement
+-- To be as powerful as IF is, it requires to allow all subpasses
 
 # User defined or GP detected expressions
 
