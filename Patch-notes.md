@@ -1,6 +1,14 @@
 # 0.2.5 [WIP]
 _xx/xx/2022_
-* Complex Ebel generation
+* Complex Ebel generation and overall GP approach improvements
+* Better terminal argument parsing
+  * All constraints are now checked and prints better messages.
+  * Parsing complexity improved. 
+* New program options and some changes to old ones
+  * Ebel output (previously `-o`) is now `-eo` or `--ebel-output`.
+  * `-o` (`--interpret-output`) is now for interpreter output, where it can be a file (for 1 input file) or a folder (for multiple input files)
+  * `-x`, `--seed`, `--sym-table-size`, `--no-warn-print`, `--no-error-print`, `--no-info-print`, `--no-fatal-print`
+  * For more information see [argument page on wiki](https://github.com/mark-sed/ebe/wiki/Ebe-arguments).
 
 # 0.2.4
 _02/02/2022_
