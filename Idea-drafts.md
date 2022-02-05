@@ -1,3 +1,27 @@
+# Arguments
+
+| __-__ | __--__           | __Argument__          | __Description__                                          | __Default value__               | __Mode__ | __Forbidden with__ | __Multiple__ |
+|-------|------------------|-----------------------|----------------------------------------------------------|---------------------------------|----------|--------------------|--------------|
+| -x    | --execute        |                       | Sets mode to C&I (compiles and interprets in one run)    |                                 | None     |                    |              |
+| -in   | --example-input  | File path             | Example input file                                       |                                 | C, C&I   |                    | Not yet      |
+| -out  | --example-output | File path             | Example output file                                      |                                 | C, C&I   |                    | Not yet      |
+| -i    | --interpret      | Ebel file path        | Interpret Ebel                                           |                                 | I, C&I   |                    | No           |
+| -o    | --ebel-output    | Ebel file path        | Path to output Ebel code                                 | _std output_                    | I, C&I   |                    | No           |
+| -expr | --expressions    |                       | Parse user expressions                                   |                                 | C, C&I   |                    | No           |
+| -it   | --iterations     | Integer > 0           | Number of iterations in each evolution                   | Dynamically picked by an engine | C, C&I   |                    | No           |
+| -e    | --evolutions     | Integer > 0           | Number of evolutions to be done                          | Dynamically picked by an engine | C, C&I   | -p                 | No           |
+| -E    | --engine         | Engine name           | Engine to use for compilation                            | `Jenn`                          | C, C&I   |                    | No           |
+| -f    | --fitness        | Fitness function name | Fitness function for compilation                         | `jaro`                          | C, C&I   |                    | No           |
+| -p    | --precision      | Integer <1..100>      | Minimum required compilation precision (-t has priority) | C: Ignored; C&I: 100            | C, C&I   | -e                 | No           |
+| -t    | --timeout        | Integer > 0           | After how many seconds at most should compilation stop   | Ignored                         | C, C&I   |                    | No           |
+|       | --version        |                       | Ebe's version                                            |                                 | None     | All                | No           |
+| -h    | --help           |                       | Usage information                                        |                                 | None     | All                | No           |
+
+3 Modes:
+- Compile (`C`)
+- Interpret (`I`)
+- Compile and interpret (`C&I`)
+
 # New instructions to extend Ebe's editing power
 
 Currently (Ebe 0.2.4) would benefit from matching based on value. Currently matching (if) based on type can be done using `Pass TYPE Expression`.
