@@ -2,7 +2,7 @@
 
 | __-__ | __--__           | __Argument__          | __Description__                                          | __Default value__               | __Mode__ | __Forbidden with__ | __Multiple__ |
 |-------|------------------|-----------------------|----------------------------------------------------------|---------------------------------|----------|--------------------|--------------|
-| -x    | --execute        |                       | Sets mode to C&I (compiles and interprets in one run)    |                                 | None     |                    |              |
+| -x    | --execute        |                       | Sets mode to C&I (compiles and interprets in one run)    |                                 | None     |                    | No           |
 | -in   | --example-input  | File path             | Example input file                                       |                                 | C, C&I   |                    | Not yet      |
 | -out  | --example-output | File path             | Example output file                                      |                                 | C, C&I   |                    | Not yet      |
 | -i    | --interpret      | Ebel file path        | Interpret Ebel                                           |                                 | I, C&I   |                    | No           |
