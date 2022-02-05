@@ -6,7 +6,8 @@
 | -in   | --example-input  | File path             | Example input file                                       |                                 | C, C&I   |                    | Not yet      |
 | -out  | --example-output | File path             | Example output file                                      |                                 | C, C&I   |                    | Not yet      |
 | -i    | --interpret      | Ebel file path        | Interpret Ebel                                           |                                 | I, C&I   |                    | No           |
-| -o    | --ebel-output    | Ebel file path        | Path to output Ebel code                                 | _std output_                    | I, C&I   |                    | No           |
+| -o    | --ebel-output    | Ebel file path        | Path to output Ebel code                                 | _standard output_               | I, C&I   |                    | No           |
+|       |                  | File path             | Input file for interpretation                            | _standard input_                | I, C&I   |                    | Yes          |
 | -expr | --expressions    |                       | Parse user expressions                                   |                                 | C, C&I   |                    | No           |
 | -it   | --iterations     | Integer > 0           | Number of iterations in each evolution                   | Dynamically picked by an engine | C, C&I   |                    | No           |
 | -e    | --evolutions     | Integer > 0           | Number of evolutions to be done                          | Dynamically picked by an engine | C, C&I   | -p                 | No           |
