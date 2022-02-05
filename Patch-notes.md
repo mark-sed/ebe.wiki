@@ -52,7 +52,7 @@ _25/10/2021_
 _15/10/2021_
 * Advanced logging system.
   * Multi-level logging (5 level currently).
-  * Logging can be enabled for certain functions using csv `file::function` format after `-v` option. `-v` can be nested or level number can be used (eg. `-vvv` or `-v3`). -DDISABLE_LOGGING during compilation can be used to completely remove logging, which might be useful for faster processing.
+  * Logging can be enabled for certain functions using csv `file::function` format after `-v` option. `-v` can be nested or level number can be used (eg. `-vvv` or `-v3`). `-DDISABLE_LOGGING` during compilation can be used to completely remove logging, which might be useful for faster processing.
   * Logging info has been added to functions for debugging.
 * Scanner is now modular so that multiple scanners (for different file types) can be added.
 * MiRANDa engine.
