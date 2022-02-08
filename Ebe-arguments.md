@@ -22,9 +22,9 @@
 |            | --seed             | Integer <1..2^32-1>                       | Seed for RNG                                             | Ignored                               | C, C&I   |                    | No           |
 |            | --sym-table-size   | Positive integer                          | Sets the size of symbol table                            | 64                                    | I, C&I   |                    | No           |
 |            | --no-warn-print    |                                           | Turns off warning messages prints                        |                                       | All      |                    | Ignored      |
-|            | --no-error-print   |                                           | Turns off non critical error message prints              |                                       | All      |                    | Ignored      |
+|            | --no-error-print   |                                           | Turns off non critical error message and warning prints  |                                       | All      |                    | Ignored      |
 |            | --no-info-print    |                                           | Turns off info messages                                  |                                       | All      |                    | Ignored      |
-|            | --no-fatal-print   |                                           | Turns off all error messages including critical ones     |                                       | All      |                    | Ignored      |
+|            | --no-fatal-print   |                                           | Turns off all warning and error messages including critical ones |                                       | All      |                    | Ignored      |
 
 3 Modes:
 - Compile (`C`)
