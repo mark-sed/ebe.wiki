@@ -9,6 +9,13 @@ _xx/xx/2022_
   * `-o` (`--interpret-output`) is now for interpreter output, where it can be a file (for 1 input file) or a folder (for multiple input files)
   * `-x`, `--seed`, `--sym-table-size`, `--no-warn-print`, `--no-error-print`, `--no-info-print`, `--no-fatal-print`
   * For more information see [argument page on wiki](https://github.com/mark-sed/ebe/wiki/Ebe-arguments).
+* Fall through expression passes
+  * If expression type is not matched, then it falls through to the next expression pass.
+  * If no more fall through is possible then NOP is executed.
+  * This allows to filter words by type.
+* Match expression pass
+  * Won't match based on word's type but based on its value.
+  * Syntax is just as for type, but type is now a string in double quotes (`PASS "42" expression`).
 
 # 0.2.4
 _02/02/2022_
