@@ -15,7 +15,7 @@ _xx/xx/2022_
   * This allows to filter words by type.
 * Match expression pass
   * Won't match based on word's type but based on its value.
-  * Syntax is just as for type, but type is now a string in double quotes (`PASS "42" expression`).
+  * Syntax is just as for type, but type is now a string in double quotes (`PASS "42" Expression`).
 
 # 0.2.4
 _02/02/2022_
