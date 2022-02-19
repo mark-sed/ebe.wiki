@@ -16,6 +16,13 @@ _xx/xx/2022_
 * Match expression pass
   * Won't match based on word's type but based on its value.
   * Syntax is just as for type, but type is now a string in double quotes (`PASS "42" Expression`).
+* Ebel pragmas
+  * Interpreter settings can be now set using "pragmas".
+  * Pragma is declared using `@pragma` keyword and all pragmas have to be declared before Ebel instructions. The keyword is then followed by pragma name and arguments for it, where quotation marks might be used to include whitespace (which is the separator). Example: `@pragma requires 0.2.5`.
+* Pragma `requires`
+  * Throws fatal error if current Ebe version does not meet specified version. If a subversion is left out, zero is used. Example: `@pragma requires 0.2`.
+* Pragma `sym_table_size`
+  * The same as `--sym-table-size` option - sets symbol table size. Example: `@pragma sym_table_size 42`.
 
 # 0.2.4
 _02/02/2022_
