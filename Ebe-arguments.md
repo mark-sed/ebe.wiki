@@ -9,6 +9,7 @@
 |            |                    | File path                                 | Input file for interpretation                            | _standard input_                      | I, C&I   |                    | Yes          |
 | -expr      | --expressions      |                                           | Parse user expressions                                   |                                       | C, C&I   |                    | Ignored      |
 | -it        | --iterations       | Integer > 0                               | Number of iterations in each evolution                   | Dynamically picked by an engine       | C, C&I   |                    | No           |
+|           | --population-size       | Integer > 0                   | Size of population for GP engines                   | Dynamically picked by an engine       | C, C&I   |                    | No           |
 | -e         | --evolutions       | Integer > 0                               | Number of evolutions to be done                          | Dynamically picked by an engine       | C, C&I   | -p                 | No           |
 | -E         | --engine           | Engine name                               | Engine to use for compilation                            | `Jenn`                                | C, C&I   |                    | No           |
 | -f         | --fitness          | Fitness function name                     | Fitness function for compilation                         | `jaro`                                | C, C&I   |                    | No           |
