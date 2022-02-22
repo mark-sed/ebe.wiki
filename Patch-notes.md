@@ -1,5 +1,12 @@
-# 0.2.5 [WIP]
+# 0.3.1 [WIP]
 _xx/xx/2022_
+
+# 0.3.0
+_22/02/2022_
+* 🎆__PUBLIC RELEASE!__🎆
+
+# 0.2.5 
+_21/02/2022_
 * Complex Ebel generation and overall GP approach improvements
 * Better terminal argument parsing
   * All constraints are now checked and prints better messages.
