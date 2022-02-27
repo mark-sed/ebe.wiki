@@ -1,5 +1,7 @@
 # 0.3.1 [WIP]
 _xx/xx/2022_
+* Support for FLOATs in user defined expressions
+* Support for FLOATs in Ebel expression passes
 
 # 0.3.0
 _22/02/2022_
