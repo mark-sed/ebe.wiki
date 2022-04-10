@@ -2,6 +2,9 @@
 _xx/xx/2022_
 * Support for FLOATs in user defined expressions
 * Support for FLOATs in Ebel expression passes
+* New engine Taylor (`-E Taylor`)
+  * Taylor uses NOP TAIL and only mutations to find fitting program.
+  * This engine is somewhat experimental, but might have better results in some cases, it's overall performance was worst on benchmarks comparing to the current Jenn engine.
 
 # 0.3.0
 _22/02/2022_
