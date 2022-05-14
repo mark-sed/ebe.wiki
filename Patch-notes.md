@@ -1,3 +1,7 @@
+# 1.0.0
+_14/05/2022_
+* 🎆 __VERSION 1.0!__ 🎆
+
 # 0.3.1
 _13/05/2022_
 * Support for string values in user defined expressions - value replacement
