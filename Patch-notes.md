@@ -1,6 +1,6 @@
 # 0.3.1
 _13/05/2022_
-* Support for string move values in user defined expressions
+* Support for string values in user defined expressions - value replacement
   * User defined expression can now contain a string in quotes (`"`), which will be moved to the specified position, just as if using NUMBER or FLOAT.
   * Such string can contain any type, meaning it can contain even delimiters, symbols, floats.... But note, that this is then takes as a single word and using for example `RETURN SWAP 42` will swap all of the values placed.
   * E.g.: `{! "Hello" !}` or even `{! "Hello there!" !}
